@@ -1,6 +1,6 @@
 ## Steps to create a Pull Request: 
 
-Create new Branch -> Make Pull Request -> Get reviews, resolve conflicts and Merge
+### Create new Branch -> Make Pull Request -> Get reviews, resolve conflicts and Merge
 
 
 Steps:
