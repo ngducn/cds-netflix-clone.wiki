@@ -29,4 +29,4 @@ Steps:
 
 [[https://github.com/ngducn/cds-netflix-clone/blob/main/assets/pull-request-complete.PNG|alt=pr]]
 
-8. (Get Reviews and Merge) Finally, the one who creates the PR will be the one who resolve conflicts and merge **AFTER RECEIVING APPROVALS**.
+8. (Get Reviews and Merge) Finally, the one who creates the PR will be the one who **resolve conflicts** and **merge** **AFTER RECEIVING APPROVALS**.
